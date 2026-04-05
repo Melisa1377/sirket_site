@@ -1,0 +1,157 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #0f172a;
+    color: white;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background: rgba(15,23,42,0.9);
+    backdrop-filter: blur(10px);
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #cbd5f5;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #38bdf8;
+}
+
+.login-btn {
+    background: #38bdf8;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 10%;
+}
+
+.hero-text h1 {
+    font-size: 3rem;
+}
+
+.hero-buttons button {
+    margin-right: 10px;
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+}
+
+.primary {
+    background: #38bdf8;
+}
+
+.secondary {
+    background: transparent;
+    border: 1px solid #38bdf8;
+    color: white;
+}
+
+.hero-image img {
+    width: 400px;
+    border-radius: 20px;
+}
+
+.features {
+    display: flex;
+    gap: 20px;
+    padding: 60px 10%;
+}
+
+.card {
+    flex: 1;
+    padding: 30px;
+    background: #1e293b;
+    border-radius: 15px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.05);
+}
+
+.services {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 60px 10%;
+}
+
+.service-card {
+    flex: 1 1 calc(25% - 20px);
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.service-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.service-card:hover {
+    transform: scale(1.05);
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 10%;
+    background: #020617;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+}
+
+.copyright {
+    text-align: center;
+    padding: 15px;
+    background: #020617;
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .features {
+        flex-direction: column;
+    }
+
+    .service-card {
+        flex: 1 1 100%;
+    }
+
+    .footer {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
